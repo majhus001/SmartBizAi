@@ -1,0 +1,9 @@
+Product,SKU,Category,Stock_Level,Reorder_Point,Supplier,Unit_Cost
+Organic Honey,PTRY-HON-01,Pantry,8,15,HoneyBee Farms,7.50
+Whole Wheat Bread,BAKE-BRD-02,Bakery,12,20,Daily Fresh Bakery,1.20
+Almond Milk,DARY-MLK-03,Dairy,25,15,Green Pastures,2.80
+Greek Yogurt,DARY-YGT-04,Dairy,4,10,Green Pastures,1.50
+Fresh Avocados,PROD-AVO-05,Produce,45,30,SunValley Growers,0.80
+Dark Chocolate,SNCK-CHOC-06,Snacks,80,25,ChocoDelight Inc.,3.00
+Eco Dish Soap,CLEN-SOP-07,Cleaning,6,10,EcoClean Co,4.20
+Paper Towels,CLEN-TOW-08,Cleaning,18,12,EcoClean Co,5.00

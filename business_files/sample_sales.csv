@@ -1,0 +1,17 @@
+Date,Product,Category,Quantity_Sold,Price_Per_Unit,Total_Revenue,Payment_Method
+2026-05-01,Organic Honey,Pantry,15,12.50,187.50,Credit Card
+2026-05-02,Whole Wheat Bread,Bakery,45,3.00,135.00,Cash
+2026-05-02,Almond Milk,Dairy,22,4.50,99.00,UPI
+2026-05-03,Greek Yogurt,Dairy,30,2.50,75.00,UPI
+2026-05-04,Fresh Avocados,Produce,60,1.80,108.00,Cash
+2026-05-05,Organic Honey,Pantry,8,12.50,100.00,Credit Card
+2026-05-06,Almond Milk,Dairy,18,4.50,81.00,UPI
+2026-05-07,Dark Chocolate,Snacks,50,5.00,250.00,Cash
+2026-05-08,Whole Wheat Bread,Bakery,38,3.00,114.00,Cash
+2026-05-09,Eco Dish Soap,Cleaning,12,6.99,83.88,Credit Card
+2026-05-10,Organic Honey,Pantry,20,12.50,250.00,UPI
+2026-05-11,Dark Chocolate,Snacks,10,5.00,50.00,Cash
+2026-05-12,Greek Yogurt,Dairy,25,2.50,62.50,UPI
+2026-05-13,Fresh Avocados,Produce,40,1.80,72.00,Cash
+2026-05-14,Eco Dish Soap,Cleaning,5,6.99,34.95,Credit Card
+2026-05-15,Paper Towels,Cleaning,30,8.50,255.00,UPI
